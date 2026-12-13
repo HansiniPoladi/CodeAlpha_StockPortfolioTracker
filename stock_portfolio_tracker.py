@@ -9,7 +9,7 @@ stocks={
 }
 total_investment=0
 print("------Welcome to Stock Portfolio Tracker------")
-print("Available Stock: ",stocks)
+print("Available Stock: \n",stocks)
 
 while True:
     stock_name=input("Enter the Stock Name (or type finish): ").upper()
